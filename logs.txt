@@ -1,0 +1,237 @@
+[2026-03-24 18:52:29] GET http://localhost:8080/ | Status: 200 | Time: 19ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 18:53:00] POST http://localhost:8080/ | Status: 200 | Time: 3ms
+Headers:
+Content-Length: 46
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:11:45] GET http://localhost:8080/ | Status: 200 | Time: 94ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:18:10] GET http://localhost:8080/ | Status: 200 | Time: 95ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:18:53] GET http://localhost:8080/ggh | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:18:54] GET http://localhost:8080/ggh | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:19:17] GET http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:21:37] POST http://localhost:8080/ | Status: 200 | Time: 9ms
+Headers:
+Content-Length: 46
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:21:39] POST http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Content-Length: 46
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:22:16] POST http://localhost:8080/658475 | Status: 200 | Time: 0ms
+Headers:
+Content-Length: 46
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:22:22] GET http://localhost:8080/658475 | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:22:28] GET http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:22:29] GET http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:22:29] GET http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:22:29] GET http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:22:29] GET http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:22:30] GET http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-24 19:22:30] GET http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-30 20:35:54] POST http://localhost:8080/ | Status: 200 | Time: 40ms
+Headers:
+Content-Length: 46
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-30 20:36:47] POST http://localhost:8080/ | Status: 400 | Time: 28ms
+Headers:
+Content-Length: 45
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-30 20:49:46] GET http://localhost:8080/ | Status: 200 | Time: 11ms
+Headers:
+sec-ch-ua: "Chromium";v="146", "Not-A.Brand";v="24", "Google Chrome";v="146"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Connection: keep-alive
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7
+Host: localhost:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+
+
+---------------------------
+[2026-03-30 20:49:46] GET http://localhost:8080/favicon.ico | Status: 200 | Time: 0ms
+Headers:
+sec-ch-ua-platform: "Windows"
+sec-ch-ua: "Chromium";v="146", "Not-A.Brand";v="24", "Google Chrome";v="146"
+sec-ch-ua-mobile: ?0
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: image
+Connection: keep-alive
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7
+Host: localhost:8080
+Referer: http://localhost:8080/
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+
+
+---------------------------
+[2026-03-31 17:56:50] GET http://localhost:8080/ | Status: 200 | Time: 26ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-31 17:56:57] POST http://localhost:8080/ | Status: 200 | Time: 3ms
+Headers:
+Content-Length: 46
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-31 17:57:01] POST http://localhost:8080/ | Status: 400 | Time: 4ms
+Headers:
+Content-Length: 45
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-31 17:57:26] POST http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Content-Length: 46
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-31 17:57:33] POST http://localhost:8080/ | Status: 400 | Time: 0ms
+Headers:
+Content-Length: 45
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-31 18:00:53] POST http://localhost:8080/ | Status: 200 | Time: 0ms
+Headers:
+Content-Length: 46
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-03-31 18:01:00] POST http://localhost:8080/ | Status: 400 | Time: 0ms
+Headers:
+Content-Length: 45
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
+[2026-04-14 18:33:42] GET http://localhost:8080/ | Status: 200 | Time: 119ms
+Headers:
+Host: localhost:8080
+
+
+---------------------------
+[2026-04-14 18:33:52] POST http://localhost:8080/ | Status: 400 | Time: 21ms
+Headers:
+Content-Length: 45
+Content-Type: application/json; charset=utf-8
+Host: localhost:8080
+
+
+---------------------------
